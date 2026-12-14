@@ -1,0 +1,194 @@
+.gate {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 18px;
+  background:
+    radial-gradient(ellipse at 10% 15%, #d6e6ff, transparent 60%),
+    radial-gradient(ellipse at 90% 90%, #e3dcff, transparent 55%), #f4f7ff;
+}
+.gate section {
+  width: min(430px, 100%);
+  padding: 34px;
+  box-shadow: 0 18px 64px #18335f15;
+  text-align: center;
+  margin: 0;
+}
+.gate i {
+  margin: 30px auto 15px;
+  width: 54px;
+  height: 54px;
+}
+.gate i svg {
+  width: 30px;
+  height: 30px;
+}
+.gate h1,
+.panel h1 {
+  font-size: 25px;
+}
+.gate p,
+.panel p {
+  font-size: 15px;
+  margin: 10px auto;
+}
+.gate label {
+  text-align: right;
+}
+.gate a,
+.panel a {
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--blue);
+  display: block;
+  margin-top: 22px;
+}
+.gate .brand,
+.panel .brand {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  align-items: center;
+}
+.pass,
+.find {
+  position: relative;
+}
+.pass button,
+.find svg {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: #7585a7;
+}
+.pass input,
+.find input {
+  padding-right: 40px;
+}
+.find input {
+  margin: 0;
+}
+.panel {
+  display: grid;
+  min-height: 100dvh;
+  grid-template-columns: 235px minmax(0, 1fr);
+}
+.panel main {
+  width: min(94%, 1040px);
+  margin: 40px auto;
+}
+.panel aside {
+  background: #11234b;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 32px 16px;
+}
+.panel aside :is(button, a) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+  color: #dbe4ff;
+  border-radius: 10px;
+  padding: 13px;
+  margin: 0;
+}
+.panel aside :is(.current, button:hover, a:hover) {
+  background: #2857dc;
+  color: white;
+}
+.panel aside a {
+  margin-top: auto;
+}
+.panel aside .brand {
+  color: white;
+}
+.panel aside small {
+  text-align: center;
+  color: #c1d2fc;
+  margin-bottom: 32px;
+}
+.panel .between {
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.panel form {
+  max-width: 500px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+  margin: 26px auto;
+}
+.metrics > * {
+  display: grid;
+  justify-content: start;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  font-size: 14px;
+  color: #627491;
+}
+.metrics b {
+  font-size: 26px;
+  color: #162956;
+}
+.metrics button:hover {
+  border-color: #829ffd;
+}
+.panel .pending {
+  color: #965109;
+}
+.panel .published {
+  color: #00805a;
+}
+.panel .rejected {
+  color: #c23345;
+}
+.panel .empty {
+  padding: 36px;
+}
+.panel .empty svg {
+  width: 42px;
+  height: 42px;
+  color: #7186ad;
+}
+.panel .error,
+.panel .success {
+  margin-top: 20px;
+}
+@media (max-width: 900px) {
+  .panel {
+    display: block;
+  }
+  .panel aside {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 12px;
+    gap: 4px;
+  }
+  .panel aside :is(button, a) {
+    padding: 9px;
+    font-size: 13px;
+  }
+  .panel aside small {
+    display: none;
+  }
+  .panel .brand {
+    width: 100%;
+    margin: 8px;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .panel main {
+    margin: 22px auto;
+  }
+  .gate section {
+    padding: 23px;
+  }
+}
