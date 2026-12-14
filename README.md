@@ -8,6 +8,32 @@ A Persian, right-to-left quiz builder with a separate review moderation dashboar
 
 Students can turn a PDF, image or pasted lesson into Persian multiple-choice or short-answer questions. The browser saves generated quizzes locally. Multiple-choice quizzes are scored automatically. Short answers include a reference response for self-review.
 
+## Screenshots
+
+### Quiz builder
+
+![Quiz builder](docs/images/quiz-builder.png)
+
+### User reviews
+
+![User reviews](docs/images/user-reviews.png)
+
+### Quiz API settings
+
+![Quiz API settings](docs/images/quiz-api-settings.png)
+
+### Admin sign-in
+
+![Admin sign-in](docs/images/admin-login.png)
+
+### Review moderation dashboard
+
+![Review moderation dashboard](docs/images/review-moderation.png)
+
+### Sentiment analysis settings
+
+![Sentiment analysis settings](docs/images/sentiment-settings.png)
+
 ## Quick start
 
 Install Node.js 24.12+ (24.x recommended). In the folder containing package.json run:
